@@ -1,15 +1,15 @@
 {
-  "name": "nuxt-app",
+  "name": "tools-box",
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "nuxt build",
-    "dev": "nuxt dev",
+    "build": "bun scripts/generate-pages.ts && nuxt build",
+    "dev": "bun scripts/generate-pages.ts && nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
     "tauri": "tauri",
-    "tauri:dev": "tauri dev",
+    "tauri:dev": "bun scripts/generate-pages.ts && tauri dev",
     "tauri:build": "tauri build",
     "tauri:build-mac": "tauri build --target universal-apple-darwin",
     "tauri:build-win": "tauri build --target x86_64-pc-windows-msvc"

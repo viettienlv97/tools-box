@@ -1,8 +1,8 @@
 {
   "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
-  "productName": "neit-cisum",
+  "productName": "Tools Box",
   "version": "0.1.0",
-  "identifier": "com.neitcisum.app",
+  "identifier": "com.veittien.toolsbox.app",
   "build": {
     "frontendDist": "../dist",
     "devUrl": "http://localhost:3000",
@@ -12,7 +12,7 @@
   "app": {
     "windows": [
       {
-        "title": "Neit Cisum",
+        "title": "Tools Box",
         "width": 800,
         "height": 600,
         "resizable": true,
